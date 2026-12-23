@@ -14,6 +14,24 @@ CloudPulse is a full-stack IT incident management application built with the MER
 - Responsive sage-green interface with loading, empty, and error states.
 - Persistent incident storage using MongoDB Atlas.
 
+## Application screenshots
+
+### Overview dashboard
+
+![CloudPulse overview dashboard](screenshots/overview.png)
+
+### Incident register
+
+![CloudPulse incident register with search and filters](screenshots/incidents.png)
+
+### Create incident
+
+![CloudPulse incident creation form](screenshots/create-incident.png)
+
+### Incident resolution
+
+![CloudPulse resolved incident](screenshots/resolved-incident.png)
+
 ## Technology stack
 
 | Layer | Technology |
@@ -21,7 +39,7 @@ CloudPulse is a full-stack IT incident management application built with the MER
 | Frontend | React, Vite, JavaScript, CSS, Lucide React |
 | Backend | Node.js, Express, CommonJS |
 | Database | MongoDB Atlas, Mongoose |
-| Development tools | VS Code, CodeZero, Git, npm, Nodemon |
+| Development tools | VS Code, Code0, Git, npm, Nodemon |
 
 ## Architecture
 
@@ -187,17 +205,19 @@ Manual testing was performed during development:
 
 The production build completed successfully. These are manual checks, not an automated test suite.
 
-## CodeZero development workflow
+## AI development experience: Code0
 
-CodeZero was used in VS Code during the internship assessment for:
+I used the [Code0 VS Code extension](https://marketplace.visualstudio.com/items?itemName=frigga.code0) to assist with development, rather than treating generated code as complete without verification.
 
-1. Planning the application architecture, data model, and API.
-2. Creating the initial Express server and health endpoint.
-3. Designing and implementing the MongoDB connection.
-4. Generating the incident model, controllers, routes, and error middleware.
-5. Generating the initial React frontend.
+| Development activity | How Code0 helped | Independent verification | Final outcome |
+| --- | --- | --- | --- |
+| Application planning | Suggested a MERN architecture, incident schema, API routes, and implementation plan. | Reviewed the proposed features and chose a manageable incident-management scope. Compared the route and folder structure with the implemented application. | A structured full-stack project with a focused incident workflow. |
+| Express server | Assisted with the initial server setup, middleware, and health endpoint. | Started the backend and opened the health endpoint in the browser to confirm the response. | Working Express API with JSON middleware, CORS, and a health endpoint. |
+| MongoDB integration | Helped implement the Mongoose connection using an environment variable. | Confirmed the database connection in the terminal, diagnosed Atlas access issues, and tested database persistence. | Working Atlas connection before the Express server starts. |
+| Incident model and APIs | Suggested the Mongoose schema, CRUD controllers, routes, validation, and error middleware. | Tested required-field validation and used PowerShell and browser requests to create, retrieve, update, and delete incidents. | Functional incident API with schema validation and persistent records. |
+| React frontend | Generated the initial dashboard, form, table, filters, and API integration. | Ran the frontend, tested navigation and incident workflows, and confirmed the Vite production build succeeded. | Working React application with live incident analytics and management views. |
 
-The generated code was reviewed, integrated, and tested during development. The dashboard design, navigation, and frontend presentation were subsequently refined.
+Code0 supported the initial implementation. I reviewed and integrated its suggestions, tested the major workflows, and used additional assistance to refine the dashboard layout, navigation, and sage-green presentation. Manual testing and the production build were used to check the integrated application.
 
 ## Scope and future improvements
 
